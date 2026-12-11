@@ -6,7 +6,7 @@ University of Lausanne).
 
 ## Layout
 
-    code/      analysis and figure scripts (this folder)
+    code/      analysis and figure scripts 
     data/   processed tables; every figure panel reads from here
     
 ## Scripts
@@ -54,7 +54,7 @@ by Δz directly. Render with:
 
 ## Data files
 
-`../data/figNx_*.csv` are named for the figure panel they feed, e.g.
+`data/figNx_*.csv` are named for the figure panel they feed, e.g.
 `fig4d_forest.csv` → Figure 4d. Other tables:
 
 | file | contents |
