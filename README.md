@@ -7,9 +7,8 @@ University of Lausanne).
 ## Layout
 
     code/      analysis and figure scripts (this folder)
-    ../data/   processed tables; every figure panel reads from here
-    ../figures/ rendered figures (PNG + PDF, 300 dpi, Type-42 fonts)
-
+    data/   processed tables; every figure panel reads from here
+    
 ## Scripts
 
 | file | produces |
